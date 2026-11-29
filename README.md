@@ -25,3 +25,5 @@ Syntax: python update_pptx_layout.py slides.pptx
 Syntax: python import_speaker_note.py slides.pptx
 * `translate_pptx.py` translate a pptx into Traditional Chinese (default) from English (default).\
 Syntax: python translate_pptx.py slides.pptx zh_TW en --delay 1.0
+* `editable_pptx.py` is a experimental application for converting a pptx into an editable version via OCR (as this is using a traditional mechanism, further formatting is requied on the generated pptx).\
+Syntax: python editable_pptx.py slides.pptx slides_editable.pptx
