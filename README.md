@@ -23,3 +23,5 @@ Syntax: python pptx_catalog.py slides.pptx
 Syntax: python update_pptx_layout.py slides.pptx
 * `import_speaker_note.py` imports speaker note in word format into the corresponding powerpoint file; use `Slide #` as seperator for individual slide speaker note.\
 Syntax: python import_speaker_note.py slides.pptx
+* `translate_pptx.py` translate a pptx into Traditional Chinese (default) from English (default).\
+Syntax: python translate_pptx.py slides.pptx zh_TW en --delay 1.0
