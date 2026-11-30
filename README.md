@@ -10,7 +10,11 @@ This repository features a curated collection of visually impressive presentatio
 * Corresponding `.png` thumbnail images sharing the same filename, and deck with `_GO` (graphics only) are version without text elements.
 * Decks can optimized and compressed using compress_pptx.py to do the compression prior upload.
 * To resuse the image, you can use [clipdrop](https://clipdrop.co/) to remove the text. 
-* For editable deck, create a `.pdf` version (or individual image) and convert the `.pdf`/image to editable `.pptx` using tools like [2pptx](https://2pptx.com/), [DeckEdit](https://deckedit.com/), [CopySlides](https://copyslides.com/), [Image2PPT](https://image2ppt.com/), [SlidesPilot](https://www.slidespilot.com/image-to-ppt), ...
+* For editable deck, there are few approaches:
+   1. Create a `.pdf` version (or individual image) and convert the `.pdf`/image to editable `.pptx` using tools like [2pptx](https://2pptx.com/), [DeckEdit](https://deckedit.com/), [CopySlides](https://copyslides.com/), [Image2PPT](https://image2ppt.com/), [SlidesPilot](https://www.slidespilot.com/image-to-ppt), ...\
+      The `editable_pptx.py` in this repository is an experimental code for the conversion.
+   3. There are many skills available in github can use with LLM to perform the conversion.
+   4. Use [WPS](https://www.wps.com/), it has a feature to convert images to editable pptx.
 
 **About the utilities:**
 * `compress_pptx.py` compresses raster images inside a .pptx file while preserving OOXML relationships and content types. By default, it converts PNGs (and other raster images) to JPEGs, downscales images larger than --max-dim (default 2000px), and saves the output as \<name\>_\<yymm\>.pptx. Use --keep-png to retain PNG files and their transparency instead of converting them to JPG.\
