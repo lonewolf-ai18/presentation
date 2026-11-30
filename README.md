@@ -12,7 +12,8 @@ This repository features a curated collection of visually impressive presentatio
 * To resuse the image, you can use [clipdrop](https://clipdrop.co/) to remove the text. 
 * For editable deck, there are few approaches:
    1. Create a `.pdf` version (or individual image) and convert the `.pdf`/image to editable `.pptx` using tools like [2pptx](https://2pptx.com/), [DeckEdit](https://deckedit.com/), [CopySlides](https://copyslides.com/), [Image2PPT](https://image2ppt.com/), [SlidesPilot](https://www.slidespilot.com/image-to-ppt), ...\
-      The `editable_pptx.py` in this repository is an experimental code for the conversion.
+      The `editable_pptx.py` in this repository is an experimental code for the conversion.\
+      However, the conversion may cause image distortion, if you are generate the content using Gemini Notebook, you can use prompt like 'Keep the graphics content, but remove all text elements' to preserve the intact version of images.
    3. There are many skills available in github can use with LLM to perform the conversion.
    4. Use [WPS](https://www.wps.com/), it has a feature to convert images to editable pptx.
 
