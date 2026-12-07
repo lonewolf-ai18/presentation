@@ -16,6 +16,7 @@ This repository features a curated collection of visually impressive presentatio
       However, conversion can distort images. If you're using Gemini Notebook, create a revised version using prompt such as 'Keep the graphics content, but remove all text elements' to keep an intact version images.
    3. There are many skills available in github can use with LLM to perform the conversion.
    4. Use [WPS](https://www.wps.com/), it has a feature to convert images to editable pptx.
+* To view the .pptx online, use chrome and install the [Github Offical Preview](https://chromewebstore.google.com/detail/github-office-preview/mjbffgolcklmpdlkkahkifcmjibpipeg?pli=1), and a one-click preview button directly on .pptx file pages on GitHub.
 
 **About the utilities:**
 * `compress_pptx.py` compresses raster images inside a .pptx file while preserving OOXML relationships and content types. By default, it converts PNGs (and other raster images) to JPEGs, downscales images larger than --max-dim (default 2000px), and saves the output as \<name\>_\<yymm\>.pptx. Use --keep-png to retain PNG files and their transparency instead of converting them to JPG.\
